@@ -1,0 +1,5 @@
+{
+  "name": "React Router",
+  "description": "A movie library application demonstrating React Router navigation, movie details, and embedded trailers.",
+  "requestFramePermissions": []
+}
